@@ -8,7 +8,7 @@
 #include <freeldr.h>
 #include <ntldr/winldr.h>
 #include <uefildr.h>
-#include <Fdt.h>
+#include <edk2/Fdt.h>
 #include <RiscVBoot.h>
 #include <ndk/ketypes.h>
 #include <libernt/fdt.h>

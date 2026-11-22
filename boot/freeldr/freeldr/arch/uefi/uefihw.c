@@ -13,7 +13,7 @@
 #include <arch/pc/pcbios.h>
 #endif
 #include <libernt/arc/loaderblk.h>
-#include <Fdt.h>
+#include <edk2/Fdt.h>
 #include <libernt/fdtlib.h>
 
 #include <debug.h>
